@@ -6,9 +6,9 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "dev": "set NODE_OPTIONS=--inspect && next dev --turbopack",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && set NODE_OPTIONS=--inspect && next dev --turbopack",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "prod": "next start",
     "pre": " npx dotenv -e environments/preprod.env -- next dev --turbo",
     "lint": "eslint . --ext .ts,.tsx -c .eslintrc.json --fix",
